@@ -19,7 +19,7 @@ link: /kaggle/input/predicting-churn-for-bank-customers/Churn_Modelling.csv
 - XGBoost
 - Support Vector Machine
 
-#Tools Used
+# Tools Used
 - Python
 - Pandas
 - NumPy
